@@ -1,5 +1,7 @@
 # Registro de validação Windows
 
+Essa página é exclusiva para uso de contribuidores do projeto.
+
 Copie este arquivo para registrar uma sessão. Preencha `passou`, `falhou` ou `não executado`; não deixe um campo vazio com significado de aprovação. Use somente dados de teste e não identifique participantes.
 
 ## Ambiente e pacote
