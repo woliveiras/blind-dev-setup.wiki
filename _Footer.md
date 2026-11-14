@@ -1,0 +1,1 @@
+[Guia de uso](https://github.com/woliveiras/blind-dev-setup/wiki) · [Baixar para Windows x64](https://github.com/woliveiras/blind-dev-setup/releases/latest/download/blind-dev-setup-windows-x64.exe) · [Código e contribuições](https://github.com/woliveiras/blind-dev-setup)
