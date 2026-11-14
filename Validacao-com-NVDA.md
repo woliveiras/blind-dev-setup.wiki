@@ -1,5 +1,7 @@
 # Protocolo de validação com NVDA
 
+Essa página é exclusiva para uso de contribuidores do projeto.
+
 Antes dos dez passos, conclua as etapas A e B de [TESTE-WINDOWS.md](https://github.com/woliveiras/blind-dev-setup/wiki/Teste-no-Windows) e prepare o exemplo conforme [PYTHON-COM-UV.md](https://github.com/woliveiras/blind-dev-setup/wiki/Python-com-uv) e [EXTENSOES-PYTHON.md](https://github.com/woliveiras/blind-dev-setup/wiki/Extensoes-Python). Abra python-example.code-workspace no VS Code portátil. Sem as extensões, símbolos, diagnósticos e depuração ficam não executados.
 
 Execute os dez testes por teclado, sem depender do mouse. Registre versão do Windows, versão do NVDA, sintetizador, características da máquina sem identificar a pessoa, extensões e resultado de cada passo em uma cópia de [RESULTADOS-VALIDACAO.md](https://github.com/woliveiras/blind-dev-setup/wiki/Ficha-de-validacao).
