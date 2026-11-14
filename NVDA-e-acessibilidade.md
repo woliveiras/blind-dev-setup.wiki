@@ -2,13 +2,13 @@
 
 O projeto entrega uma cópia portátil limpa. Preferências de voz, velocidade, pronúncia e add-ons não são aplicadas automaticamente porque são pessoais e add-ons executam código dentro do NVDA.
 
-## Limites da cópia portátil
+Depois que você configurar a versão portátil, o seu pendrive vai levar suas configurações para qualquer lugar.
 
-NVDA Portable não oferece inicialização no login, leitura de telas UAC, leitura de telas seguras nem acesso confiável a aplicativos elevados. Evite executar VS Code, DBeaver ou terminais como administrador. Quando esses fluxos forem necessários, instale o NVDA permanentemente no computador pela fonte oficial.
+## Limites de uma cópia portátil
+
+NVDA Portable não oferece inicialização no login, leitura de telas UAC, leitura de telas seguras nem acesso confiável a aplicativos elevados. Evite executar o VS Code, o DBeaver ou terminais __como administrador__. Quando esses fluxos forem necessários, instale o NVDA permanentemente no computador a partir da fonte oficial.
 
 ## Perfil inicial sugerido
-
-Estas são recomendações para testar, não valores universais:
 
 - no perfil do editor, nível de símbolos All;
 - anúncio de indentação por Speech para iniciantes;
@@ -22,11 +22,11 @@ Estas são recomendações para testar, não valores universais:
 
 Crie perfis separados para editor, terminal e navegador em Preferences, Configuration Profiles. Use o gatilho da aplicação atual e valide cada perfil.
 
-Para Python, confira a pronúncia de parênteses, colchetes, chaves, dois-pontos, aspas, igual, maior, menor, asterisco, barras, underscore, hífen, arroba e cardinal. Sequências como ==, !=, <=, >=, //, ** e -> podem receber pronúncias próprias.
+Para Python, confira a pronúncia de parênteses, colchetes, chaves, dois-pontos, aspas, igual, maior, menor, asterisco, barras, underscore, hífen, arroba e cardinal. Sequências como ==, !=, <=, >=, //, ** e -> podem ter pronúncias próprias.
 
 ## VS Code
 
-O perfil já ativa suporte a acessibilidade, quatro espaços, inserção de espaços e minimap desativado. Use:
+O perfil já ativa o suporte à acessibilidade, os quatro espaços, a inserção de espaços e o minimap desativado. Use:
 
 - Alt+F1 para ajuda de acessibilidade;
 - Alt+F2 para a vista acessível, inclusive em saída longa do terminal;
