@@ -1,5 +1,7 @@
 # Teste de aceitação no notebook Windows
 
+Essa página é exclusiva para uso de contribuidores do projeto.
+
 Use este roteiro com o pacote da revisão que será avaliada. O ZIP de teste inclui links para este roteiro e para a ficha de validação, além de BUILD-INFO.txt, antes mesmo da preparação do pendrive. Preencha uma cópia de [RESULTADOS-VALIDACAO.md](https://github.com/woliveiras/blind-dev-setup/wiki/Ficha-de-validacao). Um resultado no seu notebook é evidência para essa máquina; se houver ferramentas já instaladas, registre-as. Isso não equivale a testar uma instalação limpa do Windows.
 
 ## Antes de começar
