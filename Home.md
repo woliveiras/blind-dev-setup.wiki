@@ -33,6 +33,5 @@ O link baixa o executável da release mais recente.
 - [Protocolo por teclado com NVDA](https://github.com/woliveiras/blind-dev-setup/wiki/Validacao-com-NVDA).
 - [Ficha para registrar os resultados](https://github.com/woliveiras/blind-dev-setup/wiki/Ficha-de-validacao).
 
-A verificação do assistente confere arquivos e configurações. O uso com NVDA ainda exige validação prática com pessoas cegas; testes automatizados não comprovam acessibilidade.
+A verificação do assistente confere arquivos e configurações.
 
-Os guias completos ficam nesta Wiki. Os arquivos entregues com o programa e no pendrive contêm links para estas páginas; salve uma cópia se precisar consultar sem internet.
