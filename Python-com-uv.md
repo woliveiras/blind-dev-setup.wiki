@@ -36,8 +36,6 @@ A configuração incluída aponta o depurador para `.venv\Scripts\python.exe`. P
 5. No terminal, execute `uv run --no-python-downloads python debug_example.py --fail`. O código de saída deve ser diferente de zero, com `ZeroDivisionError` na divisão de `average`. Esse erro é intencional: a lista está vazia.
 6. Localize a linha do traceback no editor e execute novamente sem `--fail`. O resultado deve voltar a ser `Média: 4.0`. A configuração `Python: traceback intencional` permite repetir o cenário no depurador.
 
-Registre separadamente falha de execução, dificuldade de navegação e ausência de anúncio do leitor de tela. Uma interface que abre não comprova acessibilidade.
-
 ## Mudança da letra da unidade
 
 Um `.venv` pode guardar caminhos absolutos. Se deixar de funcionar após uma mudança de letra, feche os programas, renomeie a pasta `.venv` para um nome de cópia ainda inexistente e repita o comando `uv sync` acima. Confira o novo ambiente antes de remover a cópia. Reabra o arquivo de workspace e selecione o interpretador atual.
