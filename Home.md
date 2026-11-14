@@ -6,7 +6,7 @@ Prepare um pendrive com ferramentas de desenvolvimento para Windows 11 x64 e use
 
 **[Baixar o programa para Windows 11 x64 (.exe)](https://github.com/woliveiras/blind-dev-setup/releases/latest/download/blind-dev-setup-windows-x64.exe)**
 
-O link baixa o executável da release mais recente. Você não precisa procurar o arquivo em Assets, instalar Go ou compilar o projeto.
+O link baixa o executável da release mais recente.
 
 ## Comece por aqui
 
